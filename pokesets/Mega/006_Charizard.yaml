@@ -1,0 +1,19 @@
+# Why only mega X set?
+species: Charizard
+setname: Mega
+tags: [standard, Mega]
+item: [Everstone]
+ability: [Blaze]
+moves:
+    - [Fire Punch]
+    - [Dragon Claw]
+    - [Will-O-Wisp]
+    - [Dragon Dance]
+gender: [m, f]
+happiness: 255
+biddable: True
+rarity: 1
+ball: [Ultra]
+nature: Adamant
+evs: 0
+ivs: 0

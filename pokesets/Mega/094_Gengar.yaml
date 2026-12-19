@@ -1,0 +1,39 @@
+species: Gengar
+setname: Shiny Mega
+ball: [Dusk]
+tags: [halloween, Mega]
+item: Everstone
+ability: Shadow Tag
+moves:
+    - [Sludge Bomb]
+    - [Shadow Ball]
+    - [Focus Blast]
+    - [Destiny Bond]
+happiness: 255
+gender: [m,f]
+biddable: True
+rarity: 0.1
+shiny: True
+ivs: {hp: 0, atk: 0, def: 0, spA: 0, spD: 0, spe: 0}
+evs: {hp: 0, atk: 0, def: 0, spA: 0, spD: 0, spe: 0}
+nature: Brave
+hidden: false
+---
+species: Gengar
+setname: Mega
+tags: [standard, Mega]
+item: [Everstone]
+ability: [Shadow Tag]
+moves:
+    - [Dark Pulse]
+    - [Night Shade]
+    - [Perish Song]
+    - [Substitute]
+gender: [m, f]
+happiness: 255
+biddable: True
+rarity: 1.0
+ball: [Heal]
+nature: Naughty
+evs: 0
+ivs: 0
